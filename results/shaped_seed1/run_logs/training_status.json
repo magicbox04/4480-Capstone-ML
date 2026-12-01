@@ -1,0 +1,53 @@
+{
+    "shaped": {
+        "lesson_num": 0
+    },
+    "stage": {
+        "lesson_num": 3
+    },
+    "Platformer": {
+        "checkpoints": [
+            {
+                "steps": 499975,
+                "file_path": "results\\shaped_seed1\\Platformer\\Platformer-499975.onnx",
+                "reward": -1.4999998286366463,
+                "creation_time": 1796089519.541187,
+                "auxillary_file_paths": [
+                    "results\\shaped_seed1\\Platformer\\Platformer-499975.pt"
+                ]
+            },
+            {
+                "steps": 999981,
+                "file_path": "results\\shaped_seed1\\Platformer\\Platformer-999981.onnx",
+                "reward": -1.5993996858596802,
+                "creation_time": 1796092819.598254,
+                "auxillary_file_paths": [
+                    "results\\shaped_seed1\\Platformer\\Platformer-999981.pt"
+                ]
+            },
+            {
+                "steps": 1000109,
+                "file_path": "results\\shaped_seed1\\Platformer\\Platformer-1000109.onnx",
+                "reward": -1.5993996858596802,
+                "creation_time": 1796092819.6662,
+                "auxillary_file_paths": [
+                    "results\\shaped_seed1\\Platformer\\Platformer-1000109.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1000109,
+            "file_path": "results\\shaped_seed1\\Platformer.onnx",
+            "reward": -1.5993996858596802,
+            "creation_time": 1796092819.6662,
+            "auxillary_file_paths": [
+                "results\\shaped_seed1\\Platformer\\Platformer-1000109.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}

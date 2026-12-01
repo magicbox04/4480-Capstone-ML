@@ -1,0 +1,32 @@
+{
+    "stage": {
+        "lesson_num": 0
+    },
+    "Platformer": {
+        "checkpoints": [
+            {
+                "steps": 8421,
+                "file_path": "results\\curriculum01\\Platformer\\Platformer-8421.onnx",
+                "reward": null,
+                "creation_time": 1796080825.7553096,
+                "auxillary_file_paths": [
+                    "results\\curriculum01\\Platformer\\Platformer-8421.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 8421,
+            "file_path": "results\\curriculum01\\Platformer.onnx",
+            "reward": null,
+            "creation_time": 1796080825.7553096,
+            "auxillary_file_paths": [
+                "results\\curriculum01\\Platformer\\Platformer-8421.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
