@@ -28,6 +28,9 @@
 # Visual Studio cache directory
 .vs/
 
+# Visual Studio Code
+.vscode/
+
 # Gradle cache directory
 .gradle/
 
@@ -73,3 +76,24 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# ============================================
+# ML-Agents
+# ============================================
+
+# Training outputs (checkpoints, TensorBoard logs).
+# Back these up separately (e.g. Google Drive / OneDrive).
+# Copy final .onnx models into Assets/Models/ so they are tracked.
+/results/
+
+# Python caches (if any scripts live in the repo)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ============================================
+# OS files
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
