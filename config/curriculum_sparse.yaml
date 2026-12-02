@@ -15,7 +15,7 @@ behaviors:
       extrinsic:
         gamma: 0.99
         strength: 1.0
-    max_steps: 1000000
+    max_steps: 1500000
     time_horizon: 128
     summary_freq: 10000
 
@@ -27,19 +27,25 @@ environment_parameters:
         completion_criteria:
           measure: progress
           behavior: Platformer
-          threshold: 0.15
+          threshold: 0.08
         value: 1
       - name: Stage2
         completion_criteria:
           measure: progress
           behavior: Platformer
-          threshold: 0.35
+          threshold: 0.20
         value: 2
+      - name: Stage2_5
+        completion_criteria:
+          measure: progress
+          behavior: Platformer
+          threshold: 0.44
+        value: 3
       - name: Stage3
         completion_criteria:
           measure: progress
           behavior: Platformer
-          threshold: 0.6
-        value: 3
-      - name: Stage4
+          threshold: 0.72
         value: 4
+      - name: Stage4
+        value: 5

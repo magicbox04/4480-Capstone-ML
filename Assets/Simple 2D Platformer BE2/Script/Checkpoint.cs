@@ -3,6 +3,8 @@ using UnityEngine;
 public class Checkpoint : MonoBehaviour
 {
     bool passed;
+    public bool requireKey = false;
+    public int forKey = 0;
 
     public void ResetCheckpoint()
     {
@@ -15,7 +17,8 @@ public class Checkpoint : MonoBehaviour
 
         player p = collision.GetComponentInParent<player>();
         if (p == null) return;
-
+        if (forKey > 0 && p.manager.keyIndex != forKey - 1) return;
+        if (requireKey && !p.manager.hasKey) return;
         passed = true;
         p.OnCheckpoint();
     }
